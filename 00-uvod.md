@@ -57,7 +57,7 @@ Komentár sleduje systematiku vyhlášky. Každá z deviatich častí tvorí jed
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nie je ručne upravované; zdrojové HTML je zabezpečené kontrolným súčtom SHA-256. Výklad je vypracovaný bez využitia komerčných právnych databáz, výlučne zo samotného textu vyhlášky a jej poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy a technické normy sa uvádzajú len v rozsahu, v akom ich uvádza samotná vyhláška.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nie je ručne upravované; zdrojové HTML je zabezpečené kontrolným súčtom SHA-256. Výklad je vypracovaný bez využitia komerčných právnych databáz, výlučne zo samotného textu vyhlášky a jej poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy a technické normy sa uvádzajú len v rozsahu, v akom ich uvádza samotná vyhláška.
 
 ## Licencia a výhrada
 

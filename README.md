@@ -28,7 +28,11 @@ Pozri [INDEX.md](INDEX.md) – prehľad kapitol. Systematika vyhlášky a člene
 
 ## Metóda
 
-Doslovné znenie jednotlivých ustanovení bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné ku dňu spracovania, s kontrolným súčtom SHA-256 zdrojového HTML) a nie je ručne upravované. Prílohy č. 2 a 8 sú v zdroji dostupné len ako samostatné súbory na prevzatie a z príloh č. 6, 10 a 13 obsahuje textová podoba zdroja len nadpis alebo legendu; komentár ich funkciu vysvetľuje z odkazov v texte vyhlášky. Výklad je vypracovaný bez využitia komerčných právnych databáz, výlučne zo samotného textu vyhlášky a jej poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie komentára.** Odkazy na iné predpisy a technické normy sa uvádzajú len v rozsahu, v akom ich uvádza samotná vyhláška; obsah technických noriem komentár nevykladá. Príklady v komentári sú fiktívne.
+Doslovné znenie jednotlivých ustanovení bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné ku dňu spracovania, s kontrolným súčtom SHA-256 zdrojového HTML) a nie je ručne upravované. Prílohy č. 2 a 8 sú v zdroji dostupné len ako samostatné súbory na prevzatie a z príloh č. 6, 10 a 13 obsahuje textová podoba zdroja len nadpis alebo legendu; komentár ich funkciu vysvetľuje z odkazov v texte vyhlášky. Výklad je vypracovaný bez využitia komerčných právnych databáz, výlučne zo samotného textu vyhlášky a jej poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Odkazy na iné predpisy a technické normy sa uvádzajú len v rozsahu, v akom ich uvádza samotná vyhláška; obsah technických noriem komentár nevykladá. Príklady v komentári sú fiktívne.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia a výhrada
 

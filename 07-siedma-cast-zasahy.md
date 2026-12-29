@@ -62,6 +62,13 @@ Požiadavka „trvale voľnej“ šírky má význam aj pri užívaní: parkovan
 
 Príklad: Ak sa k obytnému súboru vo vnútrobloku vchádza podjazdom s výškou 4,0 m, prístupová komunikácia nespĺňa odsek 4 a hasičská technika by nemusela prejsť; projektant musí riešiť iný vjazd.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/19/2022](https://obcan.justice.sk/content/public/item/ca8c910d-b0af-4612-b1be-f0a391b470ea) — 28. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-19-2022.md)
+  > „Z čl. 13 ods. 1 písm. c) ústavy pritom vyplýva, že jediným podzákonným právnym predpisom, ktorým možno ukladať povinnosti je nariadenie vlády, čo znamená, že povinnosť musí byť v zásade ustanovená zákonom a vo vykonávajúcej vyhláške môžu byť len podrobnosti takejto povinnosti. Ak teda znenie uvádzacej vety § 4 zákona č. 314/2001 Z.z. ustanovuje povinnosti „len“ právnickým osobám a podnikajúcim fyzickým osobám, nemala by na jeho podklade prijatá vykonávacia vyhláška zaväzovať aj nepodnikajúce fyzické osoby, akou bola v danom prípade aj stavebníčka. Z obsahu vyhlášky č. 94/2004 Z.z. však vyplýva presný opak.“
+  >
+  > „Paradoxne to znamená, že pokiaľ krajský súd vytýkal žalovanému a prvostupňovému orgánu nepreskúmateľnosť ich rozhodnutí pre nezrozumiteľnosť predovšetkým vo vzťahu k aplikácií § 82 vyhlášky č. 94/2004 Z.z., primárne je nezrozumiteľnosť obsiahnutá v samotnom právnom predpise, ktorý mal byť správnymi orgánmi aplikovaný.“
+
 ### § 83 — Nástupná plocha
 
 **Znenie predpisu:**
